@@ -1,0 +1,86 @@
+# ACS Map APIs
+
+## Contents
+*  [Script 3000 - Door Unlocker](#3000)
+*  [Script 3001 - Door Closed](#3001)
+*  [Script 3002 - Generic Door](#3002)
+*  [Script 3003 - Secret Door](#3003)
+*  [Script 3003 - Give Automap](#3004)
+*  [Script 3003 - WIP Level](#3005)
+
+## Scripts
+
+The Map APIs contains a `acs/mapapis.acs` file.
+
+<a name="3000"></a>
+
+### Script 3000 - Door Unlocker
+
+Opens the specified door (change action to [Script 3002](#3002) and change texture to opened).
+
+```c
+Script 3000 (int line_front, int line_back, bool nosound = false) // Door Unlocker
+```
+*  line_front - Id of the door's front line
+*  line_front - Id of the door's back line
+*  nosound    - Don't play the "Access granted" sound
+
+**Note!** If the door is mirrored while executing this script, swap the door_front and door_back values.
+
+<a name="3001"></a>
+
+### Script 3001 - Door Closed
+
+Display "Door closed!" text and play "Access denied" sound.
+
+```c
+Script 3001 (void) // Door Closed
+```
+
+<a name="3002"></a>
+
+### Script 3002 - Generic Door
+
+Generic door with default DRRP open parameters.
+
+```c
+Script 3002 (int sectorid = 0) // Generic Door
+```
+*  sectorid - Id of the door's sector (use 0 to open activator's sector)
+
+<a name="3003"></a>
+
+### Script 3003 - Secret Door
+
+Secret door with default DRRP open parameters.
+
+```c
+Script 3003 (int sectorid = 0) // Secret Door
+```
+*  sectorid - Id of the door's sector (use 0 to open activator's sector)
+
+<a name="3004"></a>
+
+### Script 3004 - Give Automap
+
+Give automap
+
+```c
+Script 3004 (void) // Give Automap
+```
+
+<a name="3005"></a>
+
+### Script 3005 - WIP Level
+
+Display message
+
+```
+Warning!
+This level is under construction!
+Part of the functionality may not work correctly, or not work at all!
+```
+
+```c
+Script 3005 (void) // WIP Level
+```
