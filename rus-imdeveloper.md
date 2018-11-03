@@ -1,0 +1,14 @@
+# WIKI разработчика
+
+## Разработка
+
+- [Документация по ACS API](https://github.com/DRRP-Team/DRRP/wiki/DEV-ACS-Map-APIs)
+- [Документация по API DECORATE акторов](https://github.com/DRRP-Team/DRRP/wiki/DEV-DECORATE-Actors-API)
+- [Полезная информация (HowTo)](https://github.com/DRRP-Team/DRRP/wiki/DEV-HowTo)
+- [Документация по локализации и LANGUAGE файлам](https://github.com/DRRP-Team/DRRP/wiki/DEV-LANGUAGE_rus)
+
+## Данные
+
+- [Количество ХП монстров](https://github.com/DRRP-Team/DRRP/wiki/DRPG-Monsters-Health)
+- [Урон от оружия](https://github.com/DRRP-Team/DRRP/wiki/DRPG-Weapons-damage)
+- [Значения Doom RPG скриптов](https://github.com/DRRP-Team/DRRP/wiki/DRPG-Scripts)
