@@ -6,4 +6,5 @@
     ![fork](https://i.postimg.cc/kGWxVxDv/image.png)
 3. Внести изменения в свой локальный репозиторий
 4. Отправить нам `Pull request`
+
    ![New pull request](https://i.postimg.cc/j2jb2hMG/image.png)
