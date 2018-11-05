@@ -6,4 +6,5 @@
     ![fork](https://i.postimg.cc/kGWxVxDv/image.png);
 3. Changed in your local repository;
 4. Send us `Pull request`
+
 ![New pull request](https://i.postimg.cc/j2jb2hMG/image.png)
