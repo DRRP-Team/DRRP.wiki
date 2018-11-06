@@ -5,8 +5,9 @@
 *  [Script 3001 - Door Closed](#3001)
 *  [Script 3002 - Generic Door](#3002)
 *  [Script 3003 - Secret Door](#3003)
-*  [Script 3003 - Give Automap](#3004)
-*  [Script 3003 - WIP Level](#3005)
+*  [Script 3004 - Give Automap](#3004)
+*  [Script 3005 - WIP Level](#3005)
+*  [Script 3006 - Jammed Door](#3006)
 
 ## Scripts
 
@@ -83,4 +84,14 @@ Part of the functionality may not work correctly, or not work at all!
 
 ```c
 Script 3005 (void) // WIP Level
+```
+
+<a name="3006"></a>
+
+# Script 3006 - Jammed Door
+
+Can be open by DRRPAxe
+
+```c
+Script 3006 (void) // Jammed Door
 ```
