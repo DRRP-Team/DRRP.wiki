@@ -6,6 +6,7 @@
 - [Документация по API DECORATE акторов](https://github.com/DRRP-Team/DRRP/wiki/DEV-DECORATE-Actors-API)
 - [Полезная информация (HowTo)](https://github.com/DRRP-Team/DRRP/wiki/DEV-HowTo)
 - [Документация по локализации и LANGUAGE файлам](https://github.com/DRRP-Team/DRRP/wiki/DEV-LANGUAGE_rus)
+- [Описание инструментов для разработки](https://github.com/DRRP-Team/DRRP/wiki/rus-devtools)
 
 ## Данные
 
