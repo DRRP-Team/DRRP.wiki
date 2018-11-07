@@ -26,7 +26,7 @@
 
 ## Map Parser
 
-- Разрботчики: UsernameAK, PROPHESSOR
+- Разработчики: UsernameAK, PROPHESSOR
 - Язык разработки: JavaScript
 - Запускать с помощью: JsMB Interpreter, или NW.JS
 
@@ -41,7 +41,7 @@
 ### stringparser.cpp [DEPRECATED]
 
 - Разработчики: UsernameAK
-- Язык разработчи: C++
+- Язык программирования: C++
 - Запускать с помощью: `g++ -g stringparser.cpp -o stringparser && ./stringparser <input.str> <output.txt>`
 
 Ещё одна утилита из 2017 года, написанная Синкрементом (UsernameAK). Достаёт текстовые строки из бинарных .str файлов английской версии Doom RPG и сохраняет их в текстовом виде. **На данный момент не используется.**
