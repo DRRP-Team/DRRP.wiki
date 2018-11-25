@@ -8,6 +8,7 @@
 *  [Script 3004 - Give Automap](#3004)
 *  [Script 3005 - WIP Level](#3005)
 *  [Script 3006 - Jammed Door](#3006)
+*  [Script 3007 - Door Locker](#3007) // Not yet implemented
 
 ## Scripts
 
