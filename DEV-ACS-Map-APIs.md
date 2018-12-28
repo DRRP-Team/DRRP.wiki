@@ -8,7 +8,7 @@
 *  [Script 3004 - Give Automap](#3004)
 *  [Script 3005 - WIP Level](#3005)
 *  [Script 3006 - Jammed Door](#3006)
-*  [Script 3007 - Door Locker](#3007) // Not yet implemented
+*  [Script 3007 - Door Locker](#3007)
 
 ## Scripts
 
@@ -96,3 +96,17 @@ Can be open by DRRPAxe
 ```c
 Script 3006 (void) // Jammed Door
 ```
+
+<a name="3007"></a>
+
+### Script 3007 - Door Locker
+
+Opens the specified door (change action to [Script 3002](#3002) and change texture to opened).
+
+```c
+Script 3007 (int line_front, int line_back) // Door Locker
+```
+*  line_front - Id of the door's front line
+*  line_front - Id of the door's back line
+
+**Note!** If the door is mirrored while executing this script, swap the door_front and the door_back values.
