@@ -9,6 +9,8 @@
 *  [Script 3005 - WIP Level](#3005)
 *  [Script 3006 - Jammed Door](#3006)
 *  [Script 3007 - Door Locker](#3007)
+*  [Script 3008 - Earth Quake](#3008)
+*  [Script 3009 - Damage Character](#3009)
 
 ## Scripts
 
@@ -110,3 +112,27 @@ Script 3007 (int line_front, int line_back) // Door Locker
 *  line_front - Id of the door's back line
 
 **Note!** If the door is mirrored while executing this script, swap the door_front and the door_back values.
+
+<a name="3008"></a>
+
+### Script 3008 - Earth Quake
+
+Doom RPG-compatible earth quake script.
+
+```c
+Script 3008 (int time, int intensivity) // Earth Quake
+```
+*  time - Time to quake (in Doom RPG time units)
+*  intensivity - Intensivity of quake (in Doom RPG intensivity units) [0; 12]
+
+<a name="3009"></a>
+
+### Script 3009 - Damage Character
+
+Damage or kill DRRPCharacter. Includes blood splashes, screen flash and pain/death sound.
+
+```c
+Script 3009 (int tid, bool fatal) // Earth Quake
+```
+*  tid - Tid of the character
+*  fatal - Damage (0) or kill (1) the character
