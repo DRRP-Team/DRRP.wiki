@@ -2,7 +2,7 @@
 
 ## Разработка
 
-- [Документация по ACS API](https://github.com/DRRP-Team/DRRP/wiki/DEV-ACS-Map-APIs)
+- [Документация по ACS Map APIs](https://github.com/DRRP-Team/DRRP/wiki/DEV-ACS-Map-APIs)
 - [Документация по API DECORATE акторов](https://github.com/DRRP-Team/DRRP/wiki/DEV-DECORATE-Actors-API)
 - [Полезная информация (HowTo)](https://github.com/DRRP-Team/DRRP/wiki/DEV-HowTo)
 - [Документация по локализации и LANGUAGE файлам](https://github.com/DRRP-Team/DRRP/wiki/DEV-LANGUAGE_rus)
