@@ -110,7 +110,7 @@ Opens the specified door (change action to [Script 3002](#3002) and change textu
 Script 3007 (int line_front, int line_back = 0) // Door Locker
 ```
 *  line_front - Id of the door's front line
-*  line_front - Id of the door's back line. If you're using the same textures (mirrored by scale -1), you should set this argument to 0.
+*  line_back - Id of the door's back line. If you're using the same textures (mirrored by scale -1), you should set this argument to 0.
 
 **Note!** If the door is mirrored while executing this script, swap the door_front and the door_back values.
 
