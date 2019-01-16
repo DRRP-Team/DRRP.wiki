@@ -1,4 +1,4 @@
 # Who are you?
 
-- [Player](rus-implayer)
-- [Developer](rus-imdeveloper)
+- [Player](eng-implayer)
+- [Developer](eng-imdeveloper)
