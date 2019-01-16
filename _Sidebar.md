@@ -11,6 +11,7 @@
       - [Monsters HPs](https://github.com/DRRP-Team/DRRP/wiki/DRPG-Monsters-Health)
       - [Weapons DMGs](https://github.com/DRRP-Team/DRRP/wiki/DRPG-Weapons-damage)
       - [DRPG Scripts](https://github.com/DRRP-Team/DRRP/wiki/DRPG-Scripts)
+      - [DRPG BSP Header](https://github.com/DRRP-Team/DRRP/wiki/eng-BSP-Header)
   - [Русский](https://github.com/DRRP-Team/DRRP/wiki/rus-whoareyou)
     - [Игрок](https://github.com/DRRP-Team/DRRP/wiki/rus-implayer)
     - [Разработчик](https://github.com/DRRP-Team/DRRP/wiki/rus-imdeveloper)
@@ -23,3 +24,4 @@
       - [HP Монстров](https://github.com/DRRP-Team/DRRP/wiki/DRPG-Monsters-Health)
       - [Урон Оружия](https://github.com/DRRP-Team/DRRP/wiki/DRPG-Weapons-damage)
       - [DRPG Скрипты](https://github.com/DRRP-Team/DRRP/wiki/DRPG-Scripts)
+      - [DRPG BSP Заголовок](https://github.com/DRRP-Team/DRRP/wiki/eng-BSP-Header)
