@@ -13,3 +13,4 @@
 - [Количество ХП монстров](https://github.com/DRRP-Team/DRRP/wiki/DRPG-Monsters-Health)
 - [Урон от оружия](https://github.com/DRRP-Team/DRRP/wiki/DRPG-Weapons-damage)
 - [Значения Doom RPG скриптов](https://github.com/DRRP-Team/DRRP/wiki/DRPG-Scripts)
+- [Структура BSP заголовка Doom RPG](https://github.com/DRRP-Team/DRRP/wiki/eng-BSP-Header)
