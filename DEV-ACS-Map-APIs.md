@@ -11,6 +11,7 @@
 *  [Script 3007 - Door Locker](#3007)
 *  [Script 3008 - Earth Quake](#3008)
 *  [Script 3009 - Damage Character](#3009)
+*  [Script 3010 - Colorful Door](#3010)
 
 ## Scripts
 
@@ -132,7 +133,26 @@ Script 3008 (int time, int intensivity) // Earth Quake
 Damage or kill DRRPCharacter. Includes blood splashes, screen flash and pain/death sound.
 
 ```c
-Script 3009 (int tid, bool fatal) // Earth Quake
+Script 3009 (int tid, bool fatal) // Damage Character
 ```
 *  tid - Tid of the character
 *  fatal - Damage (0) or kill (1) the character
+
+<a name="3010"></a>
+
+### Script 3010 - Colorful Door
+
+Key-locked colorful doors API.
+
+```c
+Script 3010 (int sectorid = 0, int keyid, bool mute = 0) // Colorful Door
+```
+*  sectorid - Id of the door's sector (use 0 to open activator's sector).
+*  keyid - Id of the DRRP....Card. You can find the list below.
+*  mute - If equals 1 - disable voice message and it's delay before open the door.
+
+Key IDs:
+- 1 - DRRPRedCard
+- 2 - DRRPBlueCard
+- 3 - DRRPYellowCard
+- 7 - DRRPGreenCard
