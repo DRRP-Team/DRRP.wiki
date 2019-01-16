@@ -12,6 +12,7 @@
 *  [Script 3008 - Earth Quake](#3008)
 *  [Script 3009 - Damage Character](#3009)
 *  [Script 3010 - Colorful Door](#3010)
+*  [Script 3011 - Teleport](#3011)
 
 ## Scripts
 
@@ -156,3 +157,19 @@ Key IDs:
 - 2 - DRRPBlueCard
 - 3 - DRRPYellowCard
 - 7 - DRRPGreenCard
+
+
+<a name="3011"></a>
+
+### Script 3011 - Teleport
+
+Doom RPG-like teleport to coordinates with the teleport particles.
+
+```c
+Script 3011 (fixed x, fixed y, int direction = 0) // DRPG Teleport
+```
+*  x - X coordinate
+*  y - Y coordinate
+*  direction - Direction // Not implemented yet
+
+**Note** This script not fully implemented yet
