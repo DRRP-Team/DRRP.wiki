@@ -15,7 +15,7 @@
 
 ## Scripts
 
-The Map APIs contains a `acs/mapapis.acs` file.
+The Map APIs contains in the `acs/mapapis.acs` file.
 
 <a name="3000"></a>
 
