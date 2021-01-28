@@ -8,9 +8,9 @@
   - [Old depacker](#depacker-old) [DEPRECATED]
 - [MapParser](#mapparser)
 - [StringParser](#stringparser)
+  - [newstringparser.js](#newstringparserjs)
   - [stringparser.cpp](#stringparsercpp)
   - [stringparser.js](#stringparserjs)
-  - [newstringparser.js](#newstringparserjs)
 - [ScriptParser](#scriptparser)
   - [Script Decompiler](#scriptdecompiler)
   - [Script Linker](#scriptlinker)
@@ -79,6 +79,16 @@
 
 <a name="stringparsercpp"></a>
 
+<a name="newstringparserjs"></a>
+
+### newstringparser.js
+
+- Разработчики: PROPHESSOR
+- Язык разработки: JavaScript
+- Запускать с помощью: `node newstringparser.js <input.str> <output.LANGUAGE> <режим: eng/rus> <префикс, например, SEC1>`
+
+Утилита, написанная в 2018 году и заменяющая собой stringparser.cpp и stringparser.js. В отличии от них, генерирует полноценный LANGUAGE файл, который можно потом использовать в скриптах. Поддерживает 2 режима: eng и rus. В первом текст сохраняется напрямую, а в режиме rus, местный транслит преобразовывается в русские символы. Префикс служит для задания названия уровня, согласно [стандарту LANGUAGE файлов проекта DRRP](https://github.com/DRRP-Team/DRRP/wiki/DEV-LANGUAGE_rus). Сейчас для генерации строк **используйте именно эту утилиту.**
+
 ### stringparser.cpp [DEPRECATED]
 
 - Разработчики: UsernameAK
@@ -96,16 +106,6 @@
 - Запускать с помощью: `node stringparser.js <input.txt> <output.acs>`
 
 Утилита, которая позволяет перевести текстовые файлы, сгенерированные прошлой утилитой в .acs скрипты. **На данный момент не используется.**
-
-<a name="newstringparserjs"></a>
-
-### newstringparser.js
-
-- Разработчики: PROPHESSOR
-- Язык разработки: JavaScript
-- Запускать с помощью: `node newstringparser.js <input.str> <output.LANGUAGE> <режим: eng/rus> <префикс, например, SEC1>`
-
-Утилита, написанная в 2018 году и заменяющая собой stringparser.cpp и stringparser.js. В отличии от них, генерирует полноценный LANGUAGE файл, который можно потом использовать в скриптах. Поддерживает 2 режима: eng и rus. В первом текст сохраняется напрямую, а в режиме rus, местный транслит преобразовывается в русские символы. Префикс служит для задания названия уровня, согласно [стандарту LANGUAGE файлов проекта DRRP](https://github.com/DRRP-Team/DRRP/wiki/DEV-LANGUAGE_rus). Сейчас для генерации строк **используйте именно эту утилиту.**
 
 <a name="scriptparser"></a>
 
