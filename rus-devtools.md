@@ -5,7 +5,7 @@
   - [New depacker](#depacker-new)
     - [JavaScript depacker](#depacker-new-js)
     - [C++ depacker](#depacker-new-cpp)
-  - [Old depacker(#depacker-old) [DEPRECATED]
+  - [Old depacker](#depacker-old) [DEPRECATED]
 - [MapParser](#mapparser)
 - [StringParser](#stringparser)
   - [stringparser.cpp](#stringparsercpp)
