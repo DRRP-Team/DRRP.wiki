@@ -2,6 +2,10 @@
 
 ## Содержание:
 - [Depacker](#depacker)
+  - [New depacker](#depacker-new)
+    - [JavaScript depacker](#depacker-new-js)
+    - [C++ depacker](#depacker-new-cpp)
+  - [Old depacker(#depacker-old) [DEPRECATED]
 - [MapParser](#mapparser)
 - [StringParser](#stringparser)
   - [stringparser.cpp](#stringparsercpp)
@@ -14,7 +18,43 @@
 
 <a name="depacker"></a>
 
-## Depacker [DEPRECATED]
+## Depacker
+
+Если вы пользователь Windows и у вас он заработает, рекомендуется использовать депакер от [Erick194](https://github.com/Erick194/DOOM-RPG-EXTRACTOR).
+
+<a name="depacker-new"></a>
+
+### Depacker [NEW] (node.js/c++ 2021)
+
+В связи с получением BREW версии, возникла необходимость переписать имеющийся депакер ресурсов. UsernameAK и PROPHESSOR устроили онлайн хакатон по его написанию. По скорости выиграл UsernameAK с отрывом в 2.5 часа, но версия от PROPHESSOR'а более универсальная и выдаёт уже полностью готовые текстуры.
+
+Все версии депакера поддерживают ресурсы как J2ME, так и BREW версии.
+
+<a name="depacker-new-js"></a>
+
+#### JavaScript (main.js + extract.sh)
+
+- Разработчики: PROPHESSOR
+- Язык программирования: JavaScript
+- Запускать с помощью: `node main.js && bash extract.sh`
+
+Сначала запускается `node main.js <path?>`, который берёт `palettes.bin`, `mappings.bin` и `wtexels.bin` и распаковывает их в набор сырых данных `output/texel_X_palette_y.raw`. После этого `bash extract.sh` с помощью ImageMagick конвертирует их в PNG, поворачивает, отражает чтобы привести к нормальному виду и помещает в папку `png/`, где их можно забрать.
+
+<a name="depacker-new-cpp"></a>
+
+#### C++ (cincrement.cpp)
+
+- Разработчики: UsernameAK
+- Язык программирования: C++
+- Запускать с помощью: (в теории, `g++ cincrement.cpp -o cincrement && ./cincrement`, но могут возникнуть проблемы)
+
+На скорую руку написанный депакер ради выигрыша в хакатоне. Требует внешнюю библиотеку `stb_image_write.h`.
+
+Берёт `mappings.bin`, `palette.bin` и `wtexels.bin` и распаковывает текстуры в PNG формате в папку `test_out/`. После этого их необходимо вручную повернуть и отразить.
+
+<a name="depacker-old"></a>
+
+### Depacker [DEPRECATED] (nw.js, 2017)
 
 - Разработчики: UsernameAK, PROPHESSOR
 - Язык программирования: JavaScript
