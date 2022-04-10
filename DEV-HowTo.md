@@ -24,3 +24,8 @@ Or use GitHub Action
 ```sh
 ./tools/depack_maps.sh
 ```
+
+## How to update (generate) final credits
+```sh
+./TEMP/generate_credits.sh
+```
