@@ -7,3 +7,18 @@ convert -crop 9x12 DRFONTR.png char%03d.png
 ```sh
 grep -rn . -e "Put your text here" --exclude-dir=.git -I
 ```
+
+## How to update localization
+```sh
+./tools/updateLocalization.sh
+```
+
+## How to update monsters' health and damages
+```sh
+./tools/updateBalance.sh
+```
+
+## How to depack maps (to UDMF map data and ACS scripts)
+```sh
+./tools/depack_maps.sh
+```
