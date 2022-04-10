@@ -7,9 +7,9 @@
       - [DevTools](https://github.com/DRRP-Team/DRRP/wiki/rus-devtools)
       - [How to ...](https://github.com/DRRP-Team/DRRP/wiki/DEV-HowTo)
       - [Localization](https://github.com/DRRP-Team/DRRP/wiki/DEV-LANGUAGE_rus)
-      - 
-      - [Monsters HPs](https://github.com/DRRP-Team/DRRP/wiki/DRPG-Monsters-Health)
-      - [Weapons DMGs](https://github.com/DRRP-Team/DRRP/wiki/DRPG-Weapons-damage)
+      - Doom RPG
+      - [DRPG Monsters HPs](https://github.com/DRRP-Team/DRRP/wiki/DRPG-Monsters-Health)
+      - [DRPG Weapons DMGs](https://github.com/DRRP-Team/DRRP/wiki/DRPG-Weapons-damage)
       - [DRPG Scripts](https://github.com/DRRP-Team/DRRP/wiki/DRPG-Scripts)
       - [DRPG BSP Header](https://github.com/DRRP-Team/DRRP/wiki/eng-BSP-Header)
   - [Русский](https://github.com/DRRP-Team/DRRP/wiki/rus-whoareyou)
@@ -20,8 +20,8 @@
       - [Инструменты](https://github.com/DRRP-Team/DRRP/wiki/rus-devtools)
       - [Как сделать ...](https://github.com/DRRP-Team/DRRP/wiki/DEV-HowTo)
       - [Локализация](https://github.com/DRRP-Team/DRRP/wiki/DEV-LANGUAGE_rus)
-      - 
-      - [HP Монстров](https://github.com/DRRP-Team/DRRP/wiki/DRPG-Monsters-Health)
-      - [Урон Оружия](https://github.com/DRRP-Team/DRRP/wiki/DRPG-Weapons-damage)
+      - Doom RPG
+      - [DRPG HP Монстров](https://github.com/DRRP-Team/DRRP/wiki/DRPG-Monsters-Health)
+      - [DRPG Урон Оружия](https://github.com/DRRP-Team/DRRP/wiki/DRPG-Weapons-damage)
       - [DRPG Скрипты](https://github.com/DRRP-Team/DRRP/wiki/DRPG-Scripts)
       - [DRPG BSP Заголовок](https://github.com/DRRP-Team/DRRP/wiki/eng-BSP-Header)
